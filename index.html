@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Deepak Lingala — Data Scientist & ML Engineer | Healthcare & E-commerce</title>
+<meta name="description" content="Deepak Lingala — Data Scientist and ML Engineer with 4+ years in Healthcare & E-commerce. Specializing in production AI/ML, GenAI/RAG, MLOps, and scalable data pipelines." />
+<meta name="keywords" content="Deepak Lingala, Data Scientist, Machine Learning, Healthcare AI, E-commerce, MLOps, Generative AI, RAG, NLP, Deep Learning" />
+<meta property="og:title" content="Deepak Lingala — Data Scientist & ML Engineer" />
+<meta property="og:description" content="Data Scientist & ML Engineer | Healthcare & E-commerce | ML · GenAI · MLOps" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧠%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --bg-2: #0f1420;
+    --card: #141a2a;
+    --card-hover: #1a2238;
+    --text: #e8ecf4;
+    --text-dim: #9ba7bd;
+    --text-muted: #6b7689;
+    --accent: #00d4aa;
+    --accent-2: #4f8cff;
+    --accent-3: #a855f7;
+    --border: #1f2940;
+    --border-hover: #2d3a5c;
+    --healthcare: #ff6b9d;
+    --ecommerce: #ffa94d;
+    --genai: #a855f7;
+    --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  }
+ 
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  section[id], header[id] { scroll-margin-top: 80px; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+ 
+  /* ===== Background Aurora ===== */
+  .aurora {
+    position: fixed; inset: 0; z-index: -1; overflow: hidden;
+    background: radial-gradient(ellipse at 20% 0%, rgba(0, 212, 170, 0.12), transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(79, 140, 255, 0.12), transparent 50%),
+                radial-gradient(ellipse at 50% 80%, rgba(168, 85, 247, 0.08), transparent 50%),
+                var(--bg);
+  }
+  .aurora::before {
+    content: ''; position: absolute; inset: -50%;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  }
+ 
+  /* ===== Navbar ===== */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 16px 0;
+    background: rgba(10, 14, 26, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto; padding: 0 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo {
+    font-weight: 800; font-size: 18px; color: var(--text);
+    text-decoration: none; letter-spacing: -0.02em;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .nav-logo-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 12px var(--accent);
+  }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a {
+    color: var(--text-dim); text-decoration: none; font-size: 14px;
+    font-weight: 500; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-cta {
+    padding: 8px 16px; border-radius: 8px;
+    background: var(--accent); color: #001a14;
+    font-size: 13px; font-weight: 600; text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0, 212, 170, 0.3); }
+  @media (max-width: 768px) { .nav-links { display: none; } }
+ 
+  /* ===== Layout ===== */
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 64px 0; position: relative; }
+  section + section { padding-top: 48px; }
+  @media (max-width: 768px) { section { padding: 48px 0; } section + section { padding-top: 32px; } }
+  .section-label {
+    display: inline-block; font-size: 12px; font-weight: 600;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 12px;
+    padding: 6px 14px; border-radius: 20px;
+    background: rgba(0, 212, 170, 0.1);
+    border: 1px solid rgba(0, 212, 170, 0.25);
+  }
+  .section-title {
+    font-size: clamp(28px, 4vw, 42px); font-weight: 800;
+    letter-spacing: -0.03em; margin-bottom: 16px;
+  }
+  .section-sub { color: var(--text-dim); font-size: 17px; max-width: 640px; margin-bottom: 48px; }
+ 
+  /* ===== HERO ===== */
+  .hero { min-height: 100vh; display: flex; align-items: center; padding-top: 100px; padding-bottom: 60px; }
+  .hero-inner { width: 100%; }
+  .hero-grid {
+    display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 56px; align-items: center;
+  }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-photo-wrap { order: -1; justify-self: center; }
+  }
+  .hero-photo-wrap {
+    position: relative; display: flex; justify-content: center; align-items: center;
+  }
+  .hero-photo {
+    width: min(100%, 360px); aspect-ratio: 1 / 1;
+    border-radius: 24px; object-fit: cover; object-position: center top;
+    border: 2px solid rgba(0, 212, 170, 0.35);
+    box-shadow:
+      0 30px 80px -20px rgba(0, 212, 170, 0.35),
+      0 12px 40px -12px rgba(56, 189, 248, 0.3),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+    background: var(--card);
+    display: block;
+  }
+  .hero-photo-wrap::before {
+    content: ''; position: absolute; inset: -24px;
+    background: radial-gradient(circle at center, rgba(0, 212, 170, 0.22), transparent 60%);
+    filter: blur(32px); z-index: -1; border-radius: 50%;
+  }
+  .hero-photo-ring {
+    position: absolute; inset: -10px; border-radius: 28px; pointer-events: none;
+    background: linear-gradient(135deg, rgba(0, 212, 170, 0.4), rgba(56, 189, 248, 0.3), rgba(168, 85, 247, 0.3));
+    filter: blur(0); opacity: 0.8; z-index: -1;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+    padding: 2px;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 16px; border-radius: 24px;
+    background: rgba(0, 212, 170, 0.08);
+    border: 1px solid rgba(0, 212, 170, 0.3);
+    color: var(--accent); font-size: 13px; font-weight: 600;
+    margin-bottom: 24px;
+  }
+  .hero-badge::before {
+    content: ''; width: 8px; height: 8px; border-radius: 50%;
+    background: var(--accent); animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(0, 212, 170, 0.6); }
+    50% { box-shadow: 0 0 0 8px rgba(0, 212, 170, 0); }
+  }
+ 
+  .hero-name {
+    font-size: clamp(38px, 7vw, 82px); font-weight: 900;
+    letter-spacing: -0.04em; line-height: 1.02;
+    margin-bottom: 16px;
+  }
+  .hero-name .grad {
+    background: linear-gradient(90deg, var(--accent) 0%, var(--accent-2) 50%, var(--accent-3) 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+ 
+  .hero-role {
+    font-size: clamp(22px, 3vw, 34px); font-weight: 600;
+    color: var(--text); letter-spacing: -0.01em;
+    margin-bottom: 20px;
+    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  }
+  .hero-role-level {
+    display: inline-block; padding: 6px 14px;
+    background: linear-gradient(135deg, var(--accent-2), var(--accent-3));
+    border-radius: 8px; font-size: 15px; font-weight: 700;
+    color: white; letter-spacing: 0.02em;
+  }
+ 
+  .hero-domains { display: flex; gap: 10px; margin-bottom: 32px; flex-wrap: wrap; }
+  .domain-pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 18px; border-radius: 10px;
+    font-size: 15px; font-weight: 600;
+    border: 1px solid var(--border);
+    background: var(--card);
+  }
+  .domain-pill.healthcare { border-color: rgba(255, 107, 157, 0.4); color: var(--healthcare); background: rgba(255, 107, 157, 0.08); }
+  .domain-pill.ecommerce { border-color: rgba(255, 169, 77, 0.4); color: var(--ecommerce); background: rgba(255, 169, 77, 0.08); }
+  .domain-pill.genai { border-color: rgba(168, 85, 247, 0.4); color: var(--genai); background: rgba(168, 85, 247, 0.08); }
+ 
+  .hero-summary {
+    font-size: 18px; color: var(--text-dim); line-height: 1.7;
+    max-width: 720px; margin-bottom: 36px;
+  }
+  .hero-summary strong { color: var(--text); font-weight: 600; }
+ 
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 26px; border-radius: 12px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    transition: all 0.25s; cursor: pointer; border: none;
+  }
+  .btn-primary {
+    background: var(--accent); color: #001a14;
+    box-shadow: 0 8px 24px rgba(0, 212, 170, 0.25);
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(0, 212, 170, 0.4); }
+  .btn-ghost {
+    background: var(--card); color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+ 
+  /* Hero stats */
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+    margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--border);
+  }
+  .stat-item { text-align: left; }
+  .stat-num {
+    font-size: clamp(24px, 3vw, 34px); font-weight: 800;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .stat-label { font-size: 13px; color: var(--text-dim); margin-top: 4px; font-weight: 500; }
+  @media (max-width: 640px) { .hero-stats { grid-template-columns: repeat(2, 1fr); } }
+ 
+  /* ===== About ===== */
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start;
+  }
+  @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
+  .about-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 28px; transition: border-color 0.3s;
+  }
+  .about-card + .about-card { margin-top: 16px; }
+  .about-card:hover { border-color: var(--border-hover); }
+  .about-card h3 {
+    font-size: 16px; font-weight: 700; margin-bottom: 12px;
+    display: flex; align-items: center; gap: 10px;
+    color: var(--text);
+  }
+  .about-card h3 .icon {
+    width: 36px; height: 36px; border-radius: 10px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .about-card.healthcare .icon { background: rgba(255, 107, 157, 0.12); color: var(--healthcare); }
+  .about-card.ecommerce .icon { background: rgba(255, 169, 77, 0.12); color: var(--ecommerce); }
+  .about-card.genai .icon { background: rgba(168, 85, 247, 0.12); color: var(--genai); }
+  .about-card.mlops .icon { background: rgba(79, 140, 255, 0.12); color: var(--accent-2); }
+  .about-card p { color: var(--text-dim); font-size: 15px; line-height: 1.7; }
+ 
+  /* ===== Experience ===== */
+  .timeline { position: relative; padding-left: 40px; margin-bottom: 0; }
+  .timeline::before {
+    content: ''; position: absolute; left: 12px; top: 8px; bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent), var(--accent-2), var(--accent-3));
+  }
+  .exp-item { position: relative; margin-bottom: 32px; }
+  .exp-item:last-child { margin-bottom: 0; padding-bottom: 0; }
+  .exp-item::before {
+    content: ''; position: absolute; left: -35px; top: 6px;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 4px var(--bg), 0 0 16px var(--accent);
+  }
+  .exp-header {
+    display: flex; justify-content: space-between; flex-wrap: wrap;
+    gap: 10px; margin-bottom: 12px;
+  }
+  .exp-role { font-size: 20px; font-weight: 700; }
+  .exp-role .company { color: var(--accent); }
+  .exp-meta {
+    font-size: 13px; color: var(--text-dim); font-weight: 500;
+    display: flex; gap: 12px; flex-wrap: wrap;
+  }
+  .exp-meta span { display: inline-flex; align-items: center; gap: 6px; }
+  .exp-bullets {
+    list-style: none; display: grid; gap: 10px;
+    color: var(--text-dim); font-size: 15px; line-height: 1.7;
+  }
+  .exp-bullets li { position: relative; padding-left: 22px; }
+  .exp-bullets li::before {
+    content: '▸'; position: absolute; left: 0; top: 0;
+    color: var(--accent); font-weight: 700;
+  }
+  .exp-bullets strong { color: var(--text); font-weight: 600; }
+  .exp-bullets em {
+    color: var(--accent); font-style: normal; font-weight: 600;
+  }
+  .exp-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+  .exp-tag {
+    font-size: 12px; padding: 4px 10px; border-radius: 6px;
+    background: var(--bg-2); border: 1px solid var(--border);
+    color: var(--text-dim); font-weight: 500;
+    font-family: 'JetBrains Mono', monospace;
+  }
+ 
+  /* ===== Projects ===== */
+  .project-filters {
+    display: flex; gap: 10px; margin-bottom: 36px; flex-wrap: wrap;
+  }
+  .filter-btn {
+    padding: 8px 18px; border-radius: 10px;
+    background: var(--card); border: 1px solid var(--border);
+    color: var(--text-dim); font-size: 14px; font-weight: 600;
+    cursor: pointer; transition: all 0.2s;
+    font-family: inherit;
+  }
+  .filter-btn:hover { border-color: var(--accent); color: var(--text); }
+  .filter-btn.active {
+    background: var(--accent); color: #001a14; border-color: var(--accent);
+  }
+ 
+  .project-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+  }
+  .project-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 24px; transition: all 0.3s;
+    display: flex; flex-direction: column;
+    position: relative; overflow: hidden;
+  }
+  .project-card::before {
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: var(--accent); opacity: 0; transition: opacity 0.3s;
+  }
+  .project-card.healthcare::before { background: var(--healthcare); }
+  .project-card.ecommerce::before { background: var(--ecommerce); }
+  .project-card.genai::before { background: var(--genai); }
+  .project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-hover);
+    background: var(--card-hover);
+    box-shadow: var(--shadow);
+  }
+  .project-card:hover::before { opacity: 1; }
+  .project-top {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 14px;
+  }
+  .project-tag {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; padding: 4px 10px; border-radius: 6px;
+  }
+  .project-tag.healthcare { background: rgba(255, 107, 157, 0.1); color: var(--healthcare); }
+  .project-tag.ecommerce { background: rgba(255, 169, 77, 0.1); color: var(--ecommerce); }
+  .project-tag.genai { background: rgba(168, 85, 247, 0.1); color: var(--genai); }
+  .project-tag.mlops { background: rgba(79, 140, 255, 0.1); color: var(--accent-2); }
+  .project-tag.ml { background: rgba(0, 212, 170, 0.1); color: var(--accent); }
+ 
+  .project-github {
+    color: var(--text-muted); transition: color 0.2s;
+    display: inline-flex; align-items: center;
+  }
+  .project-github:hover { color: var(--accent); }
+ 
+  .project-title {
+    font-size: 19px; font-weight: 700; margin-bottom: 10px;
+    letter-spacing: -0.01em; line-height: 1.3;
+  }
+  .project-desc {
+    color: var(--text-dim); font-size: 14.5px; line-height: 1.6;
+    flex-grow: 1; margin-bottom: 18px;
+  }
+  .project-metrics {
+    display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px;
+  }
+  .project-metric {
+    font-size: 12px; padding: 4px 10px; border-radius: 6px;
+    background: var(--bg-2); color: var(--accent); font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    border: 1px solid rgba(0, 212, 170, 0.2);
+  }
+  .project-techs {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    padding-top: 16px; border-top: 1px solid var(--border);
+  }
+  .project-tech {
+    font-size: 11.5px; color: var(--text-muted); font-weight: 500;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .project-tech::before { content: '#'; color: var(--text-muted); }
+ 
+  /* ===== Skills ===== */
+  .skills-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .skill-cat {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px; transition: border-color 0.3s;
+  }
+  .skill-cat:hover { border-color: var(--border-hover); }
+  .skill-cat-title {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent);
+    margin-bottom: 14px; display: flex; align-items: center; gap: 8px;
+  }
+  .skill-cat-title .emoji { font-size: 18px; }
+  .skill-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .skill {
+    font-size: 12.5px; padding: 5px 11px; border-radius: 6px;
+    background: var(--bg-2); color: var(--text-dim);
+    border: 1px solid var(--border);
+    font-family: 'JetBrains Mono', monospace; font-weight: 500;
+    transition: all 0.2s;
+  }
+  .skill:hover {
+    color: var(--accent); border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+ 
+  /* ===== Education ===== */
+  .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 700px) { .edu-grid { grid-template-columns: 1fr; } }
+  .edu-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 26px; transition: border-color 0.3s;
+  }
+  .edu-card:hover { border-color: var(--accent); }
+  .edu-degree { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+  .edu-school { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+  .edu-loc { color: var(--text-dim); font-size: 14px; }
+  .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+  .cert-card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 18px 20px; color: var(--text-dim);
+    font-size: 14px; font-weight: 600; transition: border-color 0.3s;
+  }
+  .cert-card:hover { border-color: var(--accent); color: var(--text); }
+ 
+  /* ===== Contact ===== */
+  .contact {
+    text-align: center; padding: 80px 24px;
+    background: linear-gradient(135deg, rgba(0, 212, 170, 0.05), rgba(79, 140, 255, 0.05));
+    border-radius: 24px; margin: 40px 0;
+    border: 1px solid var(--border);
+  }
+  .contact h2 {
+    font-size: clamp(30px, 4vw, 44px); font-weight: 800;
+    letter-spacing: -0.03em; margin-bottom: 14px;
+  }
+  .contact p {
+    color: var(--text-dim); font-size: 17px; max-width: 540px;
+    margin: 0 auto 32px;
+  }
+  .contact-links {
+    display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;
+  }
+ 
+  /* ===== Footer ===== */
+  footer {
+    text-align: center; padding: 40px 24px;
+    color: var(--text-muted); font-size: 14px;
+    border-top: 1px solid var(--border);
+  }
+ 
+  /* ===== Reveal animation (fail-safe: only hides when JS is ready) ===== */
+  .reveal { transition: opacity 0.8s ease, transform 0.8s ease; }
+  body.js-ready .reveal:not(.visible) { opacity: 0; transform: translateY(24px); }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+ 
+  /* Hidden project (filtered) */
+  .project-card.hidden { display: none; }
+</style>
+</head>
+<body>
+ 
+<div class="aurora"></div>
+ 
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo"><span class="nav-logo-dot"></span>Deepak Lingala</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+  </div>
+</nav>
+ 
+<!-- HERO -->
+<header id="top" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-grid">
+      <div class="hero-text">
+    <div class="hero-badge">Available for Data Scientist Roles · USA</div>
+    <h1 class="hero-name">
+      Hi, I'm <span class="grad">Deepak Lingala</span>
+    </h1>
+    <div class="hero-role">
+      <span>Data Scientist &amp; ML Engineer</span>
+      <span class="hero-role-level">4+ YRS</span>
+    </div>
+    <div class="hero-domains">
+      <span class="domain-pill healthcare">🏥 Healthcare AI</span>
+      <span class="domain-pill ecommerce">🛒 E-commerce</span>
+      <span class="domain-pill genai">🤖 Generative AI · RAG</span>
+    </div>
+    <p class="hero-summary">
+      Results-driven Data Scientist and ML Engineer with <strong>4+ years of experience</strong> building
+      production-oriented AI/ML systems across <strong>Healthcare</strong> and <strong>E-commerce</strong>.
+      I ship personalization, pricing, clinical analytics, NLP, GenAI/RAG, and MLOps solutions using
+      <strong>Python, SQL, PySpark, XGBoost, PyTorch, TensorFlow, LangChain, Databricks, AWS, and Azure</strong>.
+    </p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn btn-primary">
+        View My Work
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://github.com/Deepak-Lingala" target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="https://linkedin.com/in/deepak-lingala-a93b8a268" target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+ 
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">$3.5M+</div>
+        <div class="stat-label">Revenue / Margin Impact</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">Models Productionized</div>
+      </div>
+    </div>
+      </div><!-- /.hero-text -->
+ 
+      <div class="hero-photo-wrap">
+        <span class="hero-photo-ring" aria-hidden="true"></span>
+        <img class="hero-photo" src="Profile.png" alt="Deepak Lingala — Data Scientist"
+             onerror="this.onerror=null;this.src='assets/profile.jpg';"
+             loading="eager" decoding="async" />
+      </div>
+    </div><!-- /.hero-grid -->
+  </div>
+</header>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <span class="section-label">About</span>
+    <h2 class="section-title">What I do</h2>
+    <p class="section-sub">
+      I translate ambiguous business and clinical problems into deployable ML systems —
+      from HIPAA-aware clinical workflows to high-scale e-commerce personalization.
+    </p>
+ 
+    <div class="about-grid">
+      <div>
+        <div class="about-card healthcare">
+          <h3><span class="icon">🏥</span> Healthcare AI</h3>
+          <p>Clinical NLP on 100K+ physician notes, readmission risk models with AUC above 0.85, Epic EHR workflows via FHIR/HL7, and privacy-aware decision support aligned to HIPAA requirements.</p>
+        </div>
+        <div class="about-card ecommerce">
+          <h3><span class="icon">🛒</span> E-commerce Intelligence</h3>
+          <p>Two-Tower recommendation systems, real-time dynamic pricing, CNN-based visual search, churn prediction, and demand forecasting that improve CTR, margin, support efficiency, and inventory planning.</p>
+        </div>
+      </div>
+      <div>
+        <div class="about-card genai">
+          <h3><span class="icon">🤖</span> Generative AI &amp; RAG</h3>
+          <p>RAG, GraphRAG, Hybrid RAG, LangChain, LangGraph, LlamaIndex, fine-tuning, prompt engineering, and guardrails for grounded clinical, seller-analytics, and support workflows.</p>
+        </div>
+        <div class="about-card mlops">
+          <h3><span class="icon">⚙️</span> MLOps &amp; Cloud</h3>
+          <p>Scalable deployments on Azure ML, AWS SageMaker, Databricks Lakehouse, FastAPI, Docker, Kubernetes, MLflow, CI/CD, model monitoring, and drift detection.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <span class="section-label">Experience</span>
+    <h2 class="section-title">Professional journey</h2>
+    <p class="section-sub">Shipping ML systems in regulated healthcare and high-velocity e-commerce environments.</p>
+ 
+    <div class="timeline">
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">Data Scientist · <span class="company">Kaiser Permanente</span></div>
+          <div class="exp-meta">
+            <span>📍 California, USA</span>
+            <span>📅 Aug 2025 – Present</span>
+          </div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Engineered scalable ETL/ELT pipelines with <strong>Apache Spark, Airflow, dbt, Databricks Lakehouse</strong>, and Delta Lake Medallion architecture — <em>reducing clinical data processing time by 45%</em> across 5+ teams.</li>
+          <li>Integrated <strong>Epic EHR</strong> and patient data workflows using <strong>FHIR, HL7</strong>, and streaming/ETL patterns for remote patient monitoring and proactive care-alerting across high-risk cohorts.</li>
+          <li>Developed clinical NLP models with <strong>PyTorch, Hugging Face</strong>, and transformer encoders on <strong>100K+ physician notes</strong> for summarization, entity extraction, and workflow automation.</li>
+          <li>Built <strong>XGBoost</strong> risk stratification and 30-day readmission models with <em>AUC above 0.85</em>, supporting earlier intervention strategies for 10K+ high-risk patient records annually.</li>
+          <li>Deployed <strong>RAG, GraphRAG, and LangGraph</strong> healthcare copilot workflows with privacy-aware guardrails aligned to HIPAA requirements.</li>
+          <li>Productionized and monitored <strong>8+ ML workflows</strong> using MLflow, Docker, Kubernetes, FastAPI, LangSmith observability, drift checks, CI/CD, and Tableau executive dashboards.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">Azure ML</span><span class="exp-tag">Databricks</span><span class="exp-tag">FHIR/HL7</span>
+          <span class="exp-tag">PyTorch</span><span class="exp-tag">XGBoost</span><span class="exp-tag">Kafka</span>
+          <span class="exp-tag">MLflow</span><span class="exp-tag">Kubernetes</span><span class="exp-tag">HIPAA</span>
+        </div>
+      </div>
+ 
+      <div class="exp-item">
+        <div class="exp-header">
+          <div class="exp-role">Data Scientist · <span class="company">IBM</span></div>
+          <div class="exp-meta">
+            <span>📍 Hyderabad, India</span>
+            <span>📅 Apr 2021 – Jul 2024</span>
+          </div>
+        </div>
+        <ul class="exp-bullets">
+          <li>Architected <strong>Two-Tower deep learning recommendation models</strong> with TensorFlow and ranking features, boosting homepage CTR by <em>18%</em> and contributing to <em>$2M+ annualized revenue uplift</em>.</li>
+          <li>Built real-time dynamic pricing and margin optimization models using <strong>PySpark, XGBoost</strong>, and 5M+ daily competitor price signals, improving net margin by <em>9%</em> and generating <em>$1.5M+ incremental margin</em>.</li>
+          <li>Reduced inference latency from <strong>120ms to 45ms</strong> by optimizing streaming feature pipelines and serving workflows for personalization and ad targeting at <em>50M+ user scale</em>.</li>
+          <li>Developed <strong>CNN-based visual search</strong> and product matching pipelines, improving product CTR by <em>22%</em> and reducing zero-result searches by <em>31%</em>.</li>
+          <li>Fine-tuned domain LLM workflows using <strong>LoRA/QLoRA</strong> for Text-to-SQL seller analytics and built RAG-based support interfaces to reduce repetitive tier-1 support workload.</li>
+          <li>Trained <strong>LightGBM and CatBoost</strong> churn models on AWS SageMaker with <em>F1 score of 0.89</em>; built Prophet and ARIMA forecasts with <em>MAPE below 8%</em> to reduce stockout risk by 27%.</li>
+          <li>Mentored 2 junior data scientists, led code reviews, and partnered with product, engineering, and analytics teams to ship deployable ML solutions.</li>
+        </ul>
+        <div class="exp-tags">
+          <span class="exp-tag">TensorFlow</span><span class="exp-tag">PyTorch</span><span class="exp-tag">PySpark</span>
+          <span class="exp-tag">Kafka</span><span class="exp-tag">SageMaker</span><span class="exp-tag">LLMs</span>
+          <span class="exp-tag">RAG</span><span class="exp-tag">Feast</span><span class="exp-tag">Airflow</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <span class="section-label">Projects</span>
+    <h2 class="section-title">Selected work from GitHub</h2>
+    <p class="section-sub">Hands-on work spanning Healthcare AI, E-commerce analytics, Generative AI, and MLOps — each card links directly to the repo.</p>
+ 
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+      <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+      <button class="filter-btn" data-filter="genai">GenAI / LLM</button>
+      <button class="filter-btn" data-filter="ml">ML / Analytics</button>
+    </div>
+ 
+    <div class="project-grid" id="projectGrid">
+ 
+      <!-- HEALTHCARE -->
+      <a href="https://github.com/Deepak-Lingala/med-LLM" target="_blank" rel="noopener" class="project-card healthcare" data-cat="healthcare">
+        <div class="project-top">
+          <span class="project-tag healthcare">Healthcare · LLM</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">med-LLM · Multimodal Chest-X-Ray Diagnosis</h3>
+        <p class="project-desc">Multimodal deep-learning pipeline (<strong>ViT</strong>, <strong>BioMedCLIP</strong>, <strong>Clinical-T5</strong>, <strong>Flamingo-CXR</strong>) for chest-X-ray auto-diagnosis — <strong>AUROC &gt;0.90</strong> on common pathologies and <strong>&gt;0.75</strong> on rare ones. Distribution-aware sampling, curriculum learning, and focal loss lift rare-disease detection by <strong>35%</strong> while holding <strong>99% diagnostic specificity</strong>. Vision–language fusion also auto-generates radiology reports at <strong>BLEU-4 43.5%</strong> / <strong>ROUGE-L 34.6%</strong>, more than 2× prior benchmarks.</p>
+        <div class="project-techs"><span class="project-tech">ViT</span><span class="project-tech">BioMedCLIP</span><span class="project-tech">Clinical-T5</span><span class="project-tech">Flamingo-CXR</span><span class="project-tech">Multimodal</span><span class="project-tech">PyTorch</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/HealthSpark-Claims-Analytics" target="_blank" rel="noopener" class="project-card healthcare" data-cat="healthcare">
+        <div class="project-top">
+          <span class="project-tag healthcare">Healthcare · Claims</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">HealthSpark · Claims Analytics</h3>
+        <p class="project-desc">Distributed analytics on 500K synthetic healthcare claims in PySpark. A 36-feature pipeline feeds Logistic Regression, Random Forest, and GPU-accelerated XGBoost, with SHAP explainability and a FastAPI scoring endpoint. Trained on a Colab A100.</p>
+        <div class="project-techs"><span class="project-tech">PySpark</span><span class="project-tech">XGBoost</span><span class="project-tech">SHAP</span><span class="project-tech">FastAPI</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/clinical-readmission-ml" target="_blank" rel="noopener" class="project-card healthcare" data-cat="healthcare ml">
+        <div class="project-top">
+          <span class="project-tag healthcare">Healthcare · Risk ML</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Clinical Readmission ML</h3>
+        <p class="project-desc">30-day hospital-readmission risk using survival analysis — Cox Proportional Hazards, Weibull AFT, and Kaplan-Meier via <em>lifelines</em> — on FHIR R4 JSON ingested through a Medallion (Bronze/Silver/Gold) pipeline. XGBoost classifier with SHAP, FastAPI serving, and PSI-based drift monitoring.</p>
+        <div class="project-techs"><span class="project-tech">lifelines</span><span class="project-tech">XGBoost</span><span class="project-tech">SHAP</span><span class="project-tech">FHIR</span><span class="project-tech">FastAPI</span></div>
+      </a>
+ 
+      <!-- E-COMMERCE -->
+      <a href="https://github.com/Deepak-Lingala/Movie-Recommender-System-Using-Machine-Learning" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">Recommender</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Movie Recommender System</h3>
+        <p class="project-desc">Machine-learning movie recommender exploring similarity-based ranking over a film catalog.</p>
+        <div class="project-techs"><span class="project-tech">Python</span><span class="project-tech">Scikit-learn</span><span class="project-tech">Recommender</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Customer-Segmentation-Analysis" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">Customer Intel</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Customer Segmentation Analysis</h3>
+        <p class="project-desc">Unsupervised segmentation of 500K synthetic customers with K-Means on ten features — adding Return Rate, Support Calls, and Satisfaction Score alongside traditional RFM. Log transforms, Elbow + Silhouette diagnostics (k=5), and PCA-projected persona visualization.</p>
+        <div class="project-techs"><span class="project-tech">K-Means</span><span class="project-tech">PCA</span><span class="project-tech">Scikit-learn</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/AB-Testing-Framework" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">Experimentation</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">A/B Testing · Checkout Case Study</h3>
+        <p class="project-desc">E-commerce one-page checkout experiment on 100K sessions. Two-Proportion Z-Test for conversion lift, SRM chi-square check for traffic-split integrity, and confidence-interval reporting for stakeholder read-outs.</p>
+        <div class="project-techs"><span class="project-tech">Z-Test</span><span class="project-tech">SRM</span><span class="project-tech">SciPy</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/SQL-Database-Analysis" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">SQL Analytics</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">SQL E-commerce Analysis</h3>
+        <p class="project-desc">Analytical SQL over 3M rows of synthetic e-commerce data — ten business questions spanning Customer Lifetime Value, cohort retention, churn, Pareto 80/20, month-over-month growth, and market-basket analysis.</p>
+        <div class="project-techs"><span class="project-tech">SQL</span><span class="project-tech">CTE</span><span class="project-tech">Window-Fns</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Sales-Data-Dashboard" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">BI · Dashboard</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Sales Data Dashboard</h3>
+        <p class="project-desc">Power BI dashboard built over 10K retail transactions ($10.6M revenue) — Python data prep, KPI cards, and regional / product-mix / time-series views shaped for stakeholder review.</p>
+        <div class="project-techs"><span class="project-tech">Power-BI</span><span class="project-tech">Python</span><span class="project-tech">DAX</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Time-Series-Forecasting" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">Forecasting</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Time-Series Forecasting</h3>
+        <p class="project-desc">Forecasting project applying classical and statistical modeling approaches to temporal data.</p>
+        <div class="project-techs"><span class="project-tech">Python</span><span class="project-tech">Forecasting</span><span class="project-tech">Pandas</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Analyzing-Online-Shopping-Trends-and-Customer-Behavior-EDA" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">E-commerce · EDA</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Online Shopping Trends &amp; Customer Behavior</h3>
+        <p class="project-desc">Exploratory data analysis of online-shopping behavior — visualizing trends, purchase patterns, and customer-activity signals.</p>
+        <div class="project-techs"><span class="project-tech">Pandas</span><span class="project-tech">EDA</span><span class="project-tech">Matplotlib</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Customer-Churn-Prediction" target="_blank" rel="noopener" class="project-card ecommerce" data-cat="ecommerce ml">
+        <div class="project-top">
+          <span class="project-tag ecommerce">Churn · Predictive</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Customer Churn Prediction</h3>
+        <p class="project-desc">Classification project building a model to identify customers at risk of churn from their historical activity.</p>
+        <div class="project-techs"><span class="project-tech">Python</span><span class="project-tech">Classification</span><span class="project-tech">Scikit-learn</span></div>
+      </a>
+ 
+      <!-- GENAI / LLM -->
+      <a href="https://github.com/Deepak-Lingala/airlines_rag_system" target="_blank" rel="noopener" class="project-card genai" data-cat="genai">
+        <div class="project-top">
+          <span class="project-tag genai">GenAI · RAG</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Airlines RAG System</h3>
+        <p class="project-desc">Retrieval-Augmented Generation system over airline-domain documents — answering queries with grounded, retrieval-backed responses.</p>
+        <div class="project-techs"><span class="project-tech">RAG</span><span class="project-tech">LLMs</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/multi-agent-trading-assistant" target="_blank" rel="noopener" class="project-card genai" data-cat="genai">
+        <div class="project-top">
+          <span class="project-tag genai">Multi-Agent</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Multi-Agent Trading Assistant</h3>
+        <p class="project-desc">Multi-agent assistant exploring agentic LLM orchestration for trading-related tasks.</p>
+        <div class="project-techs"><span class="project-tech">Agents</span><span class="project-tech">LLMs</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Local-SLM-Benchmarking-App" target="_blank" rel="noopener" class="project-card genai" data-cat="genai">
+        <div class="project-top">
+          <span class="project-tag genai">SLM · Benchmark</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Local SLM Benchmarking App</h3>
+        <p class="project-desc">Application for benchmarking local small language models — running and comparing models on-device.</p>
+        <div class="project-techs"><span class="project-tech">SLMs</span><span class="project-tech">Evaluation</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Fine-Tuning" target="_blank" rel="noopener" class="project-card genai" data-cat="genai">
+        <div class="project-top">
+          <span class="project-tag genai">LLM · Fine-Tune</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Fine-Tuning</h3>
+        <p class="project-desc">Language-model fine-tuning experiments on domain-specific datasets.</p>
+        <div class="project-techs"><span class="project-tech">Transformers</span><span class="project-tech">LLMs</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Text-to-SQL-LLM" target="_blank" rel="noopener" class="project-card genai" data-cat="genai">
+        <div class="project-top">
+          <span class="project-tag genai">LLM · Text-to-SQL</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Text-to-SQL LLM</h3>
+        <p class="project-desc">Natural-language-to-SQL project translating English questions into executable SQL queries using large language models.</p>
+        <div class="project-techs"><span class="project-tech">LLMs</span><span class="project-tech">SQL</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Real-Time-Sentiment-Analysis-Pipeline" target="_blank" rel="noopener" class="project-card genai" data-cat="genai">
+        <div class="project-top">
+          <span class="project-tag genai">NLP · Streaming</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Real-Time Sentiment Analysis Pipeline</h3>
+        <p class="project-desc">Real-time pipeline for streaming sentiment analysis over incoming text data.</p>
+        <div class="project-techs"><span class="project-tech">NLP</span><span class="project-tech">Streaming</span><span class="project-tech">Python</span></div>
+      </a>
+ 
+      <!-- ML / Analytics -->
+      <a href="https://github.com/Deepak-Lingala/PathPilot-Graph-Based-Student-Outcome-Course-Recommendation" target="_blank" rel="noopener" class="project-card" data-cat="ml genai">
+        <div class="project-top">
+          <span class="project-tag ml">GNN · Recommender</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">PathPilot · Graph-Based Student Outcome &amp; Course Recommender</h3>
+        <p class="project-desc">Heterogeneous-graph learning system powered by <strong>GraphSAGE</strong> over students, courses, and concepts — predicts at-risk students, recommends concept-sequenced learning paths, matches learning modalities, and suggests course improvements. Full-stack with a FastAPI inference backend and a React dashboard for students and professors.</p>
+        <div class="project-techs"><span class="project-tech">PyTorch-Geometric</span><span class="project-tech">GraphSAGE</span><span class="project-tech">GNN</span><span class="project-tech">FastAPI</span><span class="project-tech">React</span><span class="project-tech">Embeddings</span></div>
+      </a>
+
+      <div class="project-card" data-cat="ml">
+        <div class="project-top">
+          <span class="project-tag ml">Fraud · Streaming ML</span>
+        </div>
+        <h3 class="project-title">Real-Time Fraud Detection System</h3>
+        <p class="project-desc">End-to-end streaming fraud detection pipeline with Kafka, Feast, XGBoost, LightGBM, Docker, Kubernetes, and MLflow. Achieved <strong>94% precision</strong>, <strong>91% recall</strong>, and sub-30ms scoring latency in prototype testing.</p>
+        <div class="project-techs"><span class="project-tech">AWS SageMaker</span><span class="project-tech">Kafka</span><span class="project-tech">XGBoost</span><span class="project-tech">FastAPI</span><span class="project-tech">MLflow</span></div>
+      </div>
+ 
+      <a href="https://github.com/Deepak-Lingala/Air-Quality-Prediction-and-Analysis" target="_blank" rel="noopener" class="project-card" data-cat="ml">
+        <div class="project-top">
+          <span class="project-tag ml">Predictive ML</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Air Quality Prediction &amp; Analysis</h3>
+        <p class="project-desc">Regression and exploratory analysis project predicting air-quality levels from weather and pollutant features.</p>
+        <div class="project-techs"><span class="project-tech">Python</span><span class="project-tech">Regression</span><span class="project-tech">EDA</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/Walt-Disney-Database-Design-SQL" target="_blank" rel="noopener" class="project-card" data-cat="ml">
+        <div class="project-top">
+          <span class="project-tag ml">Data Modeling</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Walt Disney Database Design (SQL)</h3>
+        <p class="project-desc">Relational database-design project — schema modeling and analytical SQL queries for an entertainment-domain dataset.</p>
+        <div class="project-techs"><span class="project-tech">SQL</span><span class="project-tech">ERD</span><span class="project-tech">Data-Modeling</span></div>
+      </a>
+ 
+      <a href="https://github.com/Deepak-Lingala/bank-customer-churn-prediction" target="_blank" rel="noopener" class="project-card" data-cat="ml">
+        <div class="project-top">
+          <span class="project-tag ml">Banking · ML</span>
+          <span class="project-github"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg></span>
+        </div>
+        <h3 class="project-title">Bank Customer Churn Prediction</h3>
+        <p class="project-desc">Classification project predicting churn on banking customer data.</p>
+        <div class="project-techs"><span class="project-tech">Python</span><span class="project-tech">Classification</span><span class="project-tech">Scikit-learn</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+ 
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <span class="section-label">Skills</span>
+    <h2 class="section-title">Technical toolkit</h2>
+    <p class="section-sub">The stack I reach for — from clinical data pipelines to GenAI deployments.</p>
+ 
+    <div class="skills-grid">
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🐍</span> Languages</div>
+        <div class="skill-list">
+          <span class="skill">Python</span><span class="skill">SQL</span>
+          <span class="skill">PySpark</span><span class="skill">R</span><span class="skill">Bash</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🧠</span> ML / Classical</div>
+        <div class="skill-list">
+          <span class="skill">Scikit-learn</span><span class="skill">XGBoost</span>
+          <span class="skill">LightGBM</span><span class="skill">CatBoost</span>
+          <span class="skill">Random Forests</span><span class="skill">Gradient Boosting</span>
+          <span class="skill">Uplift Modeling</span><span class="skill">A/B Testing</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🔥</span> Deep Learning</div>
+        <div class="skill-list">
+          <span class="skill">TensorFlow</span><span class="skill">PyTorch</span>
+          <span class="skill">CNNs</span><span class="skill">Vision Transformers</span>
+          <span class="skill">BioMedCLIP</span><span class="skill">Two-Tower</span>
+          <span class="skill">LSTM</span><span class="skill">GraphSAGE</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🤖</span> Generative AI</div>
+        <div class="skill-list">
+          <span class="skill">LLMs</span><span class="skill">RAG</span><span class="skill">GraphRAG</span>
+          <span class="skill">Hybrid RAG</span><span class="skill">LangChain</span>
+          <span class="skill">LangGraph</span><span class="skill">LlamaIndex</span>
+          <span class="skill">Hugging Face</span><span class="skill">LoRA</span><span class="skill">QLoRA</span>
+          <span class="skill">AI Guardrails</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">💬</span> NLP</div>
+        <div class="skill-list">
+          <span class="skill">SpaCy</span><span class="skill">Clinical NER</span>
+          <span class="skill">Semantic Search</span><span class="skill">Sentiment Analysis</span>
+          <span class="skill">Visual Search</span><span class="skill">OCR</span><span class="skill">Multimodal AI</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">⚡</span> Big Data</div>
+        <div class="skill-list">
+          <span class="skill">Apache Spark</span><span class="skill">Databricks Lakehouse</span>
+          <span class="skill">Delta Lake</span><span class="skill">Spark Structured Streaming</span>
+          <span class="skill">Medallion Architecture</span><span class="skill">AWS EMR</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🔄</span> Data Engineering</div>
+        <div class="skill-list">
+          <span class="skill">Airflow</span><span class="skill">dbt</span>
+          <span class="skill">Kafka</span><span class="skill">Feast Feature Store</span>
+          <span class="skill">ETL/ELT</span><span class="skill">Delta Lake</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">☁️</span> Cloud</div>
+        <div class="skill-list">
+          <span class="skill">Azure ML</span><span class="skill">Azure Databricks</span>
+          <span class="skill">AWS SageMaker</span><span class="skill">AWS EMR</span><span class="skill">Amazon S3</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🚀</span> MLOps</div>
+        <div class="skill-list">
+          <span class="skill">MLflow</span><span class="skill">Docker</span>
+          <span class="skill">Kubernetes</span><span class="skill">FastAPI</span><span class="skill">Ray</span>
+          <span class="skill">CI/CD</span><span class="skill">Model Monitoring</span><span class="skill">Data Drift Detection</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🏥</span> Healthcare Data</div>
+        <div class="skill-list">
+          <span class="skill">Epic EHR</span><span class="skill">FHIR</span>
+          <span class="skill">HL7</span><span class="skill">HIPAA</span>
+          <span class="skill">HITRUST</span><span class="skill">Remote Patient Monitoring</span>
+          <span class="skill">Clinical Decision Support</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">📊</span> BI / Visualization</div>
+        <div class="skill-list">
+          <span class="skill">Tableau</span><span class="skill">Power BI</span>
+          <span class="skill">Superset</span><span class="skill">Plotly</span>
+          <span class="skill">Matplotlib</span>
+        </div>
+      </div>
+      <div class="skill-cat">
+        <div class="skill-cat-title"><span class="emoji">🗃️</span> Databases</div>
+        <div class="skill-list">
+          <span class="skill">BigQuery</span><span class="skill">Redshift</span>
+          <span class="skill">PostgreSQL</span><span class="skill">SQL Server</span>
+          <span class="skill">MongoDB</span><span class="skill">Redis</span>
+          <span class="skill">Cassandra</span><span class="skill">Pinecone</span><span class="skill">FAISS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <span class="section-label">Education</span>
+    <h2 class="section-title">Academic background</h2>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-degree">Master of Science in Data Science</div>
+        <div class="edu-school">University of Arizona</div>
+        <div class="edu-loc">Tucson, AZ, USA · Aug 2024 – May 2026</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-degree">Bachelor of Technology in AI &amp; ML</div>
+        <div class="edu-school">Anurag University</div>
+        <div class="edu-loc">Hyderabad, India · Nov 2020 – Jun 2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <span class="section-label">Certifications</span>
+    <h2 class="section-title">Professional credentials</h2>
+    <div class="cert-grid">
+      <div class="cert-card">AWS Certified Machine Learning Engineer - Associate</div>
+      <div class="cert-card">Microsoft Azure Data Scientist Associate (DP-100)</div>
+      <div class="cert-card">NVIDIA Accelerated Data Science - Deep Learning Institute</div>
+      <div class="cert-card">Deep Learning Specialization - DeepLearning.AI</div>
+      <div class="cert-card">Google Certified Data Analytics Professional</div>
+      <div class="cert-card">Microsoft Power BI Data Analyst Associate (PL-300)</div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact">
+      <h2>Let's build something impactful.</h2>
+      <p>Open to <strong>Data Scientist</strong> and <strong>ML Engineer</strong> opportunities in Healthcare AI, E-commerce, and Generative AI across the USA.</p>
+      <div class="contact-links">
+        <a href="mailto:deepaklingala9@gmail.com" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          deepaklingala9@gmail.com
+        </a>
+        <a href="tel:+15204227029" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+          (520) 422-7029
+        </a>
+        <a href="https://linkedin.com/in/deepak-lingala-a93b8a268" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/Deepak-Lingala" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.04c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<footer>
+  © <span id="year"></span> Deepak Lingala · Data Scientist &amp; ML Engineer · Built with ♥ and deployed via GitHub Pages
+</footer>
+ 
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+ 
+  // Bullet-proof smooth-scroll for in-page anchor links (View My Work, Get in Touch, nav links)
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const href = link.getAttribute('href');
+      if (!href || href === '#') return;
+      const target = document.querySelector(href);
+      if (!target) return;
+      e.preventDefault();
+      const navH = document.querySelector('.nav')?.offsetHeight || 80;
+      const top = target.getBoundingClientRect().top + window.pageYOffset - navH - 12;
+      window.scrollTo({ top, behavior: 'smooth' });
+      history.pushState(null, '', href);
+    });
+  });
+ 
+  // Project filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.project-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      cards.forEach(c => {
+        if (f === 'all' || c.dataset.cat.includes(f)) {
+          c.classList.remove('hidden');
+        } else {
+          c.classList.add('hidden');
+        }
+      });
+    });
+  });
+ 
+  // Reveal on scroll (fail-safe: mark body js-ready so hidden state only applies when JS runs)
+  document.body.classList.add('js-ready');
+  const revealTargets = document.querySelectorAll('section, .project-card, .skill-cat, .about-card, .edu-card, .exp-item');
+  revealTargets.forEach(el => el.classList.add('reveal'));
+ 
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    revealTargets.forEach(el => io.observe(el));
+  } else {
+    revealTargets.forEach(el => el.classList.add('visible'));
+  }
+ 
+  // Safety net: any element still not visible after 1.5s gets force-shown
+  setTimeout(() => {
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => el.classList.add('visible'));
+  }, 1500);
+</script>
+ 
+</body>
+</html>
